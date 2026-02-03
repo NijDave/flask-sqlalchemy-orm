@@ -1,0 +1,5 @@
+users.db
+shop.db
+instance/
+__pycache__/
+.env
